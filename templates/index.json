@@ -85,7 +85,7 @@
           "settings": {
             "button_size": "medium",
             "button_label": "COMPRAR",
-            "button_link": "shopify://collections/ver-todo",
+            "button_link": "shopify://products/parilla-modular-siete-fuegos",
             "button_style_secondary": false,
             "button_alt_label": "",
             "button_alt_link": "",
@@ -98,7 +98,7 @@
       ],
       "name": "t:sections.image-banner.presets.name",
       "settings": {
-        "image": "shopify://shop_images/YUNTA_FIESTAS_BANNER.jpg",
+        "image": "shopify://shop_images/BLACK_YUNTA.jpg",
         "image_position": "center center",
         "text_box_position": "bottom-center",
         "text_alignment": "center",
@@ -107,7 +107,7 @@
         "full_width": true,
         "show_divider": false,
         "image_behavior": "none",
-        "mobile_image": "shopify://shop_images/YUNTA_FIESTAS_BANNER.jpg",
+        "mobile_image": "shopify://shop_images/BLACK_YUNTA.jpg",
         "mobile_text_alignment": "center",
         "mobile_image_ratio": "adapt",
         "stack_images_on_mobile": true,
