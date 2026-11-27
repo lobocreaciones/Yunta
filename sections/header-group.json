@@ -16,6 +16,7 @@
       "blocks": {
         "announcement_H3gz8P": {
           "type": "announcement",
+          "disabled": true,
           "settings": {
             "text": "¿TE LLEVAS TU PARRILLA YUNTA? <em><strong>AGREGA EL SET DE FIERRITOS GRATIS.</strong></em>",
             "text_on_mobile": "¿TE LLEVAS TU PARRILLA YUNTA? <em><strong>AGREGA EL SET DE FIERRITOS GRATIS.</strong></em>",
@@ -27,7 +28,6 @@
         },
         "announcement-bar-0": {
           "type": "announcement",
-          "disabled": true,
           "settings": {
             "text": "<strong>ENVÍOS A TODO CHILE CON BLUEXPRESS – </strong><em><strong>HASTA 12 CUOTAS SIN INTERÉS</strong></em>",
             "text_on_mobile": "<strong>ENVÍOS A TODO CHILE · HASTA 12 CUOTAS SIN INTERÉS</strong>",
