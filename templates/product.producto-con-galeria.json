@@ -54,6 +54,7 @@
         "announcement_R8Qt6T",
         "announcement_PMikXL"
       ],
+      "disabled": true,
       "name": "t:sections.scrolling-promotion.presets.name",
       "settings": {
         "direction": "left",
@@ -62,7 +63,7 @@
         "use_custom_colors": true,
         "colors_icon": "#ffffff",
         "colors_text": "#1a1b18",
-        "colors_background": "#DB7726",
+        "colors_background": "#db7726",
         "gradient_background": "",
         "padding_top": 16,
         "padding_bottom": 16
